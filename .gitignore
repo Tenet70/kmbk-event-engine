@@ -1,0 +1,17 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build / package artifacts
+*.zip
+*.tar.gz
+*.log
+
+# Dependencies
+node_modules/
+vendor/

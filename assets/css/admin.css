@@ -1,0 +1,69 @@
+/* KMBK Event Engine — Clean Admin Styles */
+.kmbkee-admin-wrap { max-width: 960px; }
+.kmbkee-admin-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+.kmbkee-ver-pill {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #e2e8f0;
+	color: #0f172a;
+	vertical-align: middle;
+	margin-left: 6px;
+}
+.kmbkee-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 20px 24px;
+	margin-top: 16px;
+}
+.kmbkee-panel h2 { margin-top: 0; }
+.kmbkee-metabox { display: flex; flex-direction: column; gap: 14px; padding: 6px 0; }
+.kmbkee-metabox hr { border: 0; border-top: 1px solid #e2e8f0; margin: 4px 0; }
+.kmbkee-row { display: grid; gap: 14px; align-items: end; }
+.kmbkee-row--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.kmbkee-row--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.kmbkee-metabox label { display: block; margin-bottom: 4px; font-size: 12.5px; color: #1e293b; }
+.kmbkee-metabox input[type="text"],
+.kmbkee-metabox input[type="url"],
+.kmbkee-metabox input[type="date"],
+.kmbkee-metabox input[type="time"],
+.kmbkee-metabox input[type="number"],
+.kmbkee-metabox select {
+	width: 100%;
+	max-width: 100%;
+}
+.kmbkee-check-wrap label { display: inline-flex; align-items: center; gap: 6px; padding-bottom: 6px; cursor: pointer; }
+.kmbkee-weekday-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.kmbkee-pill {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 4px;
+	padding: 4px 10px;
+	border: 1px solid #cbd5e1;
+	border-radius: 999px;
+	background: #f8fafc;
+	cursor: pointer;
+	margin: 0 !important;
+}
+.kmbkee-badge {
+	display: inline-block;
+	padding: 2px 9px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+.kmbkee-badge--ok { background: #dcfce7; color: #166534; }
+.kmbkee-badge--warn { background: #fef3c7; color: #92400e; }
+.kmbkee-badge--err { background: #fee2e2; color: #991b1b; }
+@media (max-width: 782px) {
+	.kmbkee-row--2, .kmbkee-row--3 { grid-template-columns: 1fr; }
+}
