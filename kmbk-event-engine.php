@@ -4,6 +4,7 @@
  * Plugin URI:        https://github.com/Tenet70/kmbk-event-engine
  * Description:       A fast, zero-bloat WordPress events calendar with native Gutenberg blocks, DST-safe recurring events (RFC 5545), true IANA time zones, and Google Calendar / iCal (.ics) sync—and nothing else.
  * Version:           1.0.0
+ * Tested up to: 7.2
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            KMBK Event Engine
